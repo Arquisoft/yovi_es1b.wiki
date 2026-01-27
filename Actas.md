@@ -9,7 +9,7 @@
 - Eva Menéndez Hernández, uo300181@uniovi.es
 - Moisés Montes Iglesias, uo296102@uniovi.es
 
-##💡 Decisiones
+## 💡 Decisiones
 
 - Una rama **main** principal.
 - Una rama **Development** para el desarrollo principal.
