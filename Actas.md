@@ -1,4 +1,4 @@
-# ACTA 1
+# 🗒️ ACTA 1
 
 27 de enero de 2026
 
