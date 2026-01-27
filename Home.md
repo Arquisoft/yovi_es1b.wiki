@@ -1,3 +1,14 @@
-Welcome to the yovi_es1b wiki!
+¡Bienvenido a la wiki del juego Yovi! 
 
-Visita todas las [[actas]] del equipo para mantenerte al día! 😊
+Este juego ha sido desarrollado por:
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Moisés Montes Iglesias
+- Eva Menéndez Hernández
+
+## 🔨 Decisiones
+Para el desarrollo de este proyecto se llevaron a cabo varias tomas de decisiones:
+- Reunión inicial y toma de contacto: [[Acta 1]]
+
+
