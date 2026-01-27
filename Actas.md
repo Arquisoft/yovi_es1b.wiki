@@ -1,4 +1,4 @@
-# 🗒️ Acta 1
+# Acta 1
 
 27 de enero de 2026
 
