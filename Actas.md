@@ -2,14 +2,14 @@
 
 27 de enero de 2026
 
-## Participantes
+## 👥 Participantes
 - Nahiara Sánchez García, uo295645@uniovi.es
 - Hugo Tejedor Arcoitza, uo295339@uniovi.es
 - Diego Abeijón Rodriguez, uo295689@uniovi.es
 - Eva Menéndez Hernández, uo300181@uniovi.es
 - Moisés Montes Iglesias, uo296102@uniovi.es
 
-## Decisiones
+##💡 Decisiones
 
 - Una rama **main** principal.
 - Una rama **Development** para el desarrollo principal.
