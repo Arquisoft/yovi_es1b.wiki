@@ -15,5 +15,9 @@
 - Una rama **Development** para el desarrollo principal.
 - Una rama por cada participante.
 
+## 🔚 Objetivos
+
+- Empezar a mirar el código inicial e intentar ir comprendiéndolo.
+
 
 
