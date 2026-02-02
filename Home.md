@@ -9,6 +9,6 @@ Este juego ha sido desarrollado por:
 
 ## 🔨 Decisiones
 Para el desarrollo de este proyecto se llevaron a cabo varias tomas de decisiones:
-- Reunión inicial y toma de contacto: [Acta 1](#acta-1)
+- Reunión inicial y toma de contacto: [Acta 1](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-1)
 
 
