@@ -17,7 +17,7 @@
 
 ## 🔚 Objetivos
 
-- Empezar a mirar el código inicial e intentar ir comprendiéndolo #1
+- Empezar a [mirar el código inicial](https://github.com/Arquisoft/yovi_es1b/issues/1) e intentar ir comprendiéndolo.
 
 
 
