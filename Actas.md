@@ -17,7 +17,7 @@
 
 ## 🔚 Objetivos
 
-- Empezar a mirar el código inicial e intentar ir comprendiéndolo.
+- Empezar a mirar el código inicial e intentar ir comprendiéndolo #1
 
 
 
