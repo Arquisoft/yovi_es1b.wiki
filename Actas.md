@@ -3,11 +3,11 @@
 27 de enero de 2026
 
 ## 👥 Participantes
-- Nahiara Sánchez García, uo295645@uniovi.es
-- Hugo Tejedor Arcoitza, uo295339@uniovi.es
-- Diego Abeijón Rodriguez, uo295689@uniovi.es
-- Eva Menéndez Hernández, uo300181@uniovi.es
-- Moisés Montes Iglesias, uo296102@uniovi.es
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
 
 ## 💡 Decisiones
 
@@ -26,11 +26,11 @@
 
 ## 👥 Participantes
 
-- Nahiara Sánchez García, uo295645@uniovi.es
-- Hugo Tejedor Arcoitza, uo295339@uniovi.es
-- Diego Abeijón Rodriguez, uo295689@uniovi.es
-- Eva Menéndez Hernández, uo300181@uniovi.es
-- Moisés Montes Iglesias, uo296102@uniovi.es
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
 
 ## 💡 Decisiones
 
