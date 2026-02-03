@@ -34,7 +34,9 @@
 
 ## 💡 Decisiones
 
-Se reparten los distintos apartados de la documentación entre los integrantes del equipo.
+- Se reparten los distintos apartados de la documentación entre los integrantes del equipo.
+- Se despliega el juego en local.
+- Se despliega la documentación en local.
 
 ## 🔚 Reparto de tareas
 
