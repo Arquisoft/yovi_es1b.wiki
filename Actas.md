@@ -38,8 +38,10 @@ Se reparten los distintos apartados de la documentación entre los integrantes d
 
 ## 🔚 Reparto de tareas
 
-- Nahiara Sánchez García: [Sección 2 - Restricciones arquitectónicas](https://github.com/Arquisoft/yovi_es1b/issues/3)
-- Hugo Tejedor Arcoitza: [Sección 3 - Contexto y alcance](https://github.com/Arquisoft/yovi_es1b/issues/4)
-- Diego Abeijón Rodríguez: [Sección 1 - Introducción y objetivos](https://github.com/Arquisoft/yovi_es1b/issues/4)
-- Eva Menéndez Hernández: [Sección 5 - Vista de bloques](https://github.com/Arquisoft/yovi_es1b/issues/6)
-- Moisés Montes Iglesias: [Sección 4 - Estrategia de solución](https://github.com/Arquisoft/yovi_es1b/issues/5)
+- Nahiara Sánchez García: [Sección 2 - Restricciones arquitectónicas](https://github.com/Arquisoft/yovi_es1b/issues/3) y [Sección 7 - Vista de despliegue](https://github.com/Arquisoft/yovi_es1b/issues/8)
+- Hugo Tejedor Arcoitza: [Sección 3 - Contexto y alcance](https://github.com/Arquisoft/yovi_es1b/issues/4) y [Sección 8 - Conceptos transversales](https://github.com/Arquisoft/yovi_es1b/issues/9)
+- Diego Abeijón Rodríguez: [Sección 1 - Introducción y objetivos](https://github.com/Arquisoft/yovi_es1b/issues/4) y [Sección 6 - Vista de ejecución](https://github.com/Arquisoft/yovi_es1b/issues/7)
+- Eva Menéndez Hernández: [Sección 5 - Vista de bloques](https://github.com/Arquisoft/yovi_es1b/issues/6) y [Sección 10 - Requisitos de calidad](https://github.com/Arquisoft/yovi_es1b/issues/11)
+- Moisés Montes Iglesias: [Sección 4 - Estrategia de solución](https://github.com/Arquisoft/yovi_es1b/issues/5) y [Sección 9 - Decisiones arquitectónicas](https://github.com/Arquisoft/yovi_es1b/issues/10)
+
+- Todos: [Sección 12 - Glosario](https://github.com/Arquisoft/yovi_es1b/issues/12)
