@@ -28,11 +28,18 @@
 
 - Nahiara Sánchez García
 - Hugo Tejedor Arcoitza
-- Diego Abeijón Rodriguez
+- Diego Abeijón Rodríguez
 - Eva Menéndez Hernández
 - Moisés Montes Iglesias
 
 ## 💡 Decisiones
 
+Se reparten los distintos apartados de la documentación entre los integrantes del equipo.
 
-## 🔚 Objetivos
+## 🔚 Reparto de tareas
+
+- Nahiara Sánchez García: [Sección 2 - Restricciones arquitectónicas](https://github.com/Arquisoft/yovi_es1b/issues/3)
+- Hugo Tejedor Arcoitza: [Sección 3 - Contexto y alcance](https://github.com/Arquisoft/yovi_es1b/issues/4)
+- Diego Abeijón Rodríguez: [Sección 1 - Introducción y objetivos](https://github.com/Arquisoft/yovi_es1b/issues/4)
+- Eva Menéndez Hernández: [Sección 5 - Vista de bloques](https://github.com/Arquisoft/yovi_es1b/issues/6)
+- Moisés Montes Iglesias: [Sección 4 - Estrategia de solución](https://github.com/Arquisoft/yovi_es1b/issues/5)
