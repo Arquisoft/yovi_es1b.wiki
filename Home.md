@@ -1,11 +1,12 @@
 ¡Bienvenido a la wiki del juego Yovi! 
 
 Este juego ha sido desarrollado por:
-- Nahiara Sánchez García
-- Hugo Tejedor Arcoitza
-- Diego Abeijón Rodriguez
-- Moisés Montes Iglesias
-- Eva Menéndez Hernández
+
+- Nahiara Sánchez García, uo295645@uniovi.es
+- Hugo Tejedor Arcoitza, uo295339@uniovi.es
+- Diego Abeijón Rodriguez, uo295689@uniovi.es
+- Eva Menéndez Hernández, uo300181@uniovi.es
+- Moisés Montes Iglesias, uo296102@uniovi.es
 
 ## 🔨 Decisiones
 Para el desarrollo de este proyecto se llevaron a cabo varias tomas de decisiones:
