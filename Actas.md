@@ -47,3 +47,27 @@
 - Moisés Montes Iglesias: [Sección 4 - Estrategia de solución](https://github.com/Arquisoft/yovi_es1b/issues/5) y [Sección 9 - Decisiones arquitectónicas](https://github.com/Arquisoft/yovi_es1b/issues/10)
 
 - Todos: [Sección 12 - Glosario](https://github.com/Arquisoft/yovi_es1b/issues/12) y [Comenzar despliegue local](https://github.com/Arquisoft/yovi_es1b/issues/15).
+
+
+# Acta 3
+
+10 de febrero de 2026
+
+## 👥 Participantes
+
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodríguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
+## 💡 Decisiones
+
+- Comprender el código en su totalidad
+- Terminar la documentación
+- Arreglar docker-compose.yml
+
+## 🔚 Reparto de tareas
+
+-Continuar lo de la semana pasada
+
