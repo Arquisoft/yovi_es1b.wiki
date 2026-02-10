@@ -46,4 +46,4 @@
 - Eva Menéndez Hernández: [Sección 5 - Vista de bloques](https://github.com/Arquisoft/yovi_es1b/issues/6) y [Sección 10 - Requisitos de calidad](https://github.com/Arquisoft/yovi_es1b/issues/11)
 - Moisés Montes Iglesias: [Sección 4 - Estrategia de solución](https://github.com/Arquisoft/yovi_es1b/issues/5) y [Sección 9 - Decisiones arquitectónicas](https://github.com/Arquisoft/yovi_es1b/issues/10)
 
-- Todos: [Sección 12 - Glosario](https://github.com/Arquisoft/yovi_es1b/issues/12)
+- Todos: [Sección 12 - Glosario](https://github.com/Arquisoft/yovi_es1b/issues/12) y [Comenzar despliegue local]().
