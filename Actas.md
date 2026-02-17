@@ -69,5 +69,20 @@
 
 ## 🔚 Reparto de tareas
 
--Continuar lo de la semana pasada
+- Finalizar la documentación.
+- [Realizar el despliegue en la nube](https://github.com/Arquisoft/yovi_es1b/issues/32).
+
+
+# Acta 4
+
+17 de febrero de 2026
+
+## 👥 Participantes
+
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodríguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
 
