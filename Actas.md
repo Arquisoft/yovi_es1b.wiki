@@ -85,4 +85,22 @@
 - Eva Menéndez Hernández
 - Moisés Montes Iglesias
 
+## 💡 Decisiones
+- Se estudian los requisitos de alto nivel del juego Y para comenzar a desarrollar.
+- Se mantiene la documentación al día.
+
+## 🔚 Reparto de tareas
+- Mejorar el frontend web que permita a las personas jugar partidas del juego Y.
+- Permitir un tamaño de tablero variable.
+- Mantener la aplicación desplegada y accesible a través de la Web.
+- Implementar más de una estrategia de juego y permitir al usuario seleccionar qué estrategia utilizar. Las estrategias pueden también disponer de un nivel de dificultad que también podrá ser elegido por el jugador.
+- Permitir a los usuarios registrarse en el sistema y consultar el histórico de su participación en el sistema: número de juegos realizados, estadísticas de partidas ganadas/perdidas, etc.
+- Implementar un API que permita a bots interactuar con ella. Mediante el API se podrá acceder y gestionar información de los usuarios y de las partidas. El API deberá estar documentada.
+- El API también permitirá que un bot juegue contra la aplicación.
+
+- Estudiar las características opcionales y su posible implementación.
+
+
+
+
 
