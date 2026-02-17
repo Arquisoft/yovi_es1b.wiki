@@ -92,7 +92,7 @@
 ## 🔚 Reparto de tareas
 - Mejorar el [frontend web](https://github.com/Arquisoft/yovi_es1b/issues/33) que permita a las personas jugar partidas del juego Y.
 - Permitir un [tamaño de tablero variable](https://github.com/Arquisoft/yovi_es1b/issues/34).
-- [Mantener la aplicación desplegada](https://github.com/Arquisoft/yovi_es1b/issues/35)
+- Mantener la [aplicación desplegada](https://github.com/Arquisoft/yovi_es1b/issues/35)
 - Implementar [más de una estrategia de juego](https://github.com/Arquisoft/yovi_es1b/issues/36) y permitir al usuario seleccionar qué estrategia utilizar. Las estrategias pueden también disponer de un [nivel de dificultad](https://github.com/Arquisoft/yovi_es1b/issues/38) que también podrá ser elegido por el jugador.
 - [Permitir a los usuarios registrarse en el sistema y consultar su histórico](https://github.com/Arquisoft/yovi_es1b/issues/37)
 - [Implementar un API que permita a bots interactuar con ella](https://github.com/Arquisoft/yovi_es1b/issues/new). Este API deberá estar [documentado](https://github.com/Arquisoft/yovi_es1b/issues/42).
