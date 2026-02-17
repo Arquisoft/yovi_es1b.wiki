@@ -98,7 +98,7 @@
 - Implementar un API que permita a bots interactuar con ella. Mediante el API se podrá acceder y gestionar información de los usuarios y de las partidas. El API deberá estar documentada.
 - [El API también permitirá que un bot juegue contra la aplicación](https://github.com/Arquisoft/yovi_es1b/issues/39)
 
-- Estudiar las características opcionales y su posible implementación.
+- Estudiar las [características opcionales](https://github.com/Arquisoft/yovi_es1b/issues/40) y su posible implementación.
 
 
 
