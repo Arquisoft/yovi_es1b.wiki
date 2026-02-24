@@ -114,3 +114,9 @@
 - Moisés Montes Iglesias
 
 ## 💡 Decisiones
+
+- Se divide el equipo en dos equipos, sin división estricta, para que todo el equipo pueda trabajar en sus preferencias:
+  * Un equipo de back-end.
+  * Un equipo de front-end.
+ 
+
