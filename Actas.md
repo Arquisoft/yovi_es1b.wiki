@@ -118,5 +118,12 @@
 - Se divide el equipo en dos sub-equipos, sin división estricta, para que todo el equipo pueda trabajar en sus preferencias:
   * Un equipo de back-end.
   * Un equipo de front-end.
+- Realizar los test del proyecto en el estado actual.
+
+## 🔚 Reparto de tareas
+- Cada integrante del equipo va seleccionando las issues que le van llamando la atención.
+  * Mayoritariamente divididas en back-end y front-end.
+- Realizar las [pruebas del código](https://github.com/Arquisoft/yovi_es1b/issues/47) actual, entre todos los participantes.
+
  
 
