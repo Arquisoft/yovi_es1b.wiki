@@ -101,6 +101,16 @@
 - Estudiar las [características opcionales](https://github.com/Arquisoft/yovi_es1b/issues/40) y su posible implementación.
 
 
+# Acta 5
 
+24 de febrero de 2026
 
+## 👥 Participantes
 
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodríguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
+## 💡 Decisiones
