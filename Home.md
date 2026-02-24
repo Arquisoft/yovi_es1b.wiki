@@ -13,5 +13,6 @@ Para el desarrollo de este proyecto se llevaron a cabo varias tomas de decisione
 - Reunión inicial y toma de contacto: [Acta 1](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-1)
 - Toma de decisiones: [Acta 2](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-2)
 - Reparto de tareas: [Acta 3](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-3)
+- Se decide la distribución del trabajo: [Acta 4](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-4)
 
 
