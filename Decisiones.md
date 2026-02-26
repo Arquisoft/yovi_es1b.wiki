@@ -1,0 +1,1 @@
+El equipo tuvo que tomar decisiones para desarrollar el proyecto.
