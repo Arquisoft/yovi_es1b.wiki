@@ -1,4 +1,4 @@
-El equipo tuvo que tomar decisiones para desarrollar el proyecto.
+Este documentos detalla algunas decisiones que el equipo de desarrollo ha debido tomar.
 
 # Base de Datos
 
@@ -10,8 +10,8 @@ El equipo ha decidido utilizar MongoDB como base de datos principal, a pesar de 
 
 ## Justificación
 Aunque SQL es un terreno más seguro para el equipo, los siguientes puntos justifican el salto a NoSQL:
-* **Esquema flexible**: Sobre todo en las etapas iniciales del proyecto, los requisitos de datos crecen de manera rápida.
-* **Alineación con JSON**: El flujo de datos entre React y Node.js es naturalmente JSON. MongoDB almacena documentos en formato BSON, eliminando la fricción de mapeo que suele ocasionar utilizar SQL.
+* **Esquema flexible**: Sobre todo en las etapas iniciales del proyecto, los requisitos de datos crecen de manera rápida. Con MongoDB está permitido añadir o modificar campos en los documentos sin necesidad de realizar procesos que detienen el desarrollo.
+* **Consistencia en el flujo de datos**: El uso de JSON en el frontend y en el backend se traduce de forma natural a MongoDB. Esto reduce la carga, al evitar transformaciones constantes de datos.
 * **Integración con el Stack**: 
   - Node.js: El ecosistema de Mongoose (MongoDB Driver) es maduro y altamente performante.
   - Rust: El driver oficial de MongoDB para Rust está muy bien mantenido y aprovecha la seguridad de tipos de Rust para manejar documentos BSON.
@@ -22,7 +22,7 @@ Como equipo con experiencia únicamente en SQL, se reconocen los siguientes reto
 | Riesgo | Plan de Actuación
 | :--- | :--- |
 | **Falta de experiencia** | Necesidad de invertir tiempo en investigar MongoDB y aprender a manejarlo. |
-| **Consistencia de datos** | Implementar validaciones a nivel de aplicación. |
+| **Consistencia de datos** | Implementar validaciones a nivel de aplicación para asegurar que los datos guarden una estructura coherente. |
 | **Relaciones complejas** | Aprender a usar la agregación de MongoDB y el embebido de documentos. |
 
 ## Consecuencias
