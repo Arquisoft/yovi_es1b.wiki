@@ -10,7 +10,7 @@ Este juego ha sido desarrollado por:
 
 ## Decisiones
 El equipo de desarrollo se ha visto obligado a tomar una serie de decisiones:
-- Base de datos a utilizar y su justificación. 
+- [Base de datos](https://github.com/Arquisoft/yovi_es1b/wiki/Decisiones#base-de-datos) a utilizar y su justificación. 
 
 ## 🔨 Actas
 Para el desarrollo de este proyecto se llevaron a cabo varias reuniones semanales:
