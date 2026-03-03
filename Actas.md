@@ -126,4 +126,20 @@
 - Realizar las [pruebas del código](https://github.com/Arquisoft/yovi_es1b/issues/47) actual, entre todos los participantes.
 
  
+# Acta 6
+
+3 de marzo de 2026
+
+## 👥 Participantes
+
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodríguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
+## 💡 Decisiones
+
+- Realizar test de cada pull request creada.
+- Continuar con el desarrollo de las características funcionales del juego.
 
