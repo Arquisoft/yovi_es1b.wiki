@@ -9,7 +9,7 @@ El bot opera bajo la premisa de que la mejor defensa es un buen bloqueo. En cada
 3. Prioriza bloquear el acceso a los lados faltantes y evita gastar movimientos cerca de los lados que el oponente ya ha conseguido.
 
 
-## Pro-Bot
+## Pro_Bot
 
 ### Descripción 
 A diferencia de bots que realizan movimientos aleatorios o locales, este bot tiene una visión completa del tablero, evaluando el estado global del juego en cada turno.
