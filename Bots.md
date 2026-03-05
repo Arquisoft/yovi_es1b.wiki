@@ -1,3 +1,4 @@
+con el siguiente comando se ejecuta la aplicación por consola con el bot deseado `cargo run -- --mode computer --bot <nombre del bot>`
 ## Bot Blocker
 
 ### Descripción:
