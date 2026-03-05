@@ -1,7 +1,7 @@
 #Bots 
 ## Bot Blocker
 
-### Descripción
+### Descripción:
 El bot opera bajo la premisa de que la mejor defensa es un buen bloqueo. En cada turno, analiza el estado del tablero para identificar las intenciones del oponente y coloca su ficha en la posición que maximice el bloqueo de la conectividad enemiga con el lado al que se dirige.
 ### Estrategia:
 1. Identifica los lados del tablero que al oponente le faltan por conectar.
