@@ -1,4 +1,3 @@
-#Bots 
 ## Bot Blocker
 
 ### Descripción:
