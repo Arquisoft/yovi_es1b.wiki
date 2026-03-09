@@ -27,11 +27,11 @@ Se podría describir como "Defensa preventiva prioritariamente", pues su objetiv
 
 ## Edge_Bot
 
-##Descripción
+## Descripción
 Este bot esta diseñado para una dificultad "facil". Nace de dudas sobre la implementacion del tamaño de tablero variable y la necesidad de implementacion de varios bot por dificultad
 Este bot tiene una restricción de comportamiento absoluta, se niega a jugar en el interior del tablero. Utiliza el cálculo de coordenadas matemáticas baricéntricas (detectando si la fila o la columna tocan el límite geométrico de la matriz) para confinar todos sus movimientos exclusivamente al anillo perimetral del triángulo
 
-##Estrategia:
+## Estrategia:
 El edge_bot sigue una estrategia en la que le regala el centro del tablero al oponente, lo cual resulta en que sea extremadamente fácil cortarle el paso
 Su comportamiento se resume en tres partes:
 1. Solo bordes: El bot tiene prohibido jugar en el interior del triángulo. Solo ve y utiliza las casillas que conforman el límite exterior del tablero.
@@ -41,10 +41,10 @@ Su comportamiento se resume en tres partes:
 
 ## Attacker_bot
 
-##Descipción
+## Descipción
 El bot atacante es un bot de dificultad "alta" que prioriza su propio camino antes de preocuparse por el camino de su rival. Utiliza el mismo algoritmo de búsqueda en anchura (BFS) que el Pro_Bot para medir distancias topológicas, pero invierte radicalmente los pesos heurísticos.
 
-##Estrategia: 
+## Estrategia: 
 Su comportamiento se define como "agresividad ciega pero inteligente". Se centra en hacer su propio camino e ignora al jugador humano casi toda la partida. Sigue varias reglas:
 - Antes de pensar en ninguna táctica compleja, el bot comprueba lo evidente. Si puede poner una ficha y ganar inmediatamente, lo hace. Si ve que al jugador humano le falta solo una ficha para ganar, tira su plan a la basura y le bloquea esa casilla
 - Al principio de la partida, su máxima prioridad es dominar el centro del tablero. Una vez lo consigue, no pone fichas sueltas al azar; siempre intenta que sus fichas nuevas toquen a las que ya tiene
