@@ -39,7 +39,7 @@ Su comportamiento se resume en tres partes:
 3. Mecanismo de seguridad: Si la partida se alarga mucho y los bordes se llenan por completo de fichas, el bot se salta su propia norma. Para evitar que el juego se bloquee o dé error, pondrá su ficha en cualquier casilla vacía del centro.
 
 
-##Attacker_bot
+## Attacker_bot
 
 ##Descipción
 El bot atacante es un bot de dificultad "alta" que prioriza su propio camino antes de preocuparse por el camino de su rival. Utiliza el mismo algoritmo de búsqueda en anchura (BFS) que el Pro_Bot para medir distancias topológicas, pero invierte radicalmente los pesos heurísticos.
