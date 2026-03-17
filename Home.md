@@ -18,6 +18,9 @@ Para el desarrollo de este proyecto se llevaron a cabo varias reuniones semanale
 - Toma de decisiones: [Acta 2](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-2)
 - Reparto de tareas: [Acta 3](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-3)
 - Se decide la distribución del trabajo: [Acta 4](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-4)
+- Se decide la distribución del trabajo: [Acta 5](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-5)
+- Se decide la distribución del trabajo: [Acta 6](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-6)
+- Se decide la distribución del trabajo: [Acta 7](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-7)
 
 
 
