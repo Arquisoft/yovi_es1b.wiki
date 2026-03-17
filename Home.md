@@ -17,10 +17,11 @@ Para el desarrollo de este proyecto se llevaron a cabo varias reuniones semanale
 - Reunión inicial y toma de contacto: [Acta 1](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-1)
 - Toma de decisiones: [Acta 2](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-2)
 - Reparto de tareas: [Acta 3](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-3)
-- Se decide la distribución del trabajo: [Acta 4](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-4)
-- Se decide la distribución del trabajo: [Acta 5](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-5)
-- Se decide la distribución del trabajo: [Acta 6](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-6)
-- Se decide la distribución del trabajo: [Acta 7](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-7)
+- Distribución del trabajo: [Acta 4](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-4)
+- Comprobación trabajo realizado: [Acta 5](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-5)
+- Test y preparar entrega: [Acta 6](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-6)
+- Segundo entregable: [Acta 7](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-7)
+- Reparto de tareas: [Acta 8](https://github.com/Arquisoft/yovi_es1b/wiki/Actas#acta-8)
 
 
 
