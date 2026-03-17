@@ -143,3 +143,15 @@
 - Realizar test de cada pull request creada.
 - Continuar con el desarrollo de las características funcionales del juego.
 
+
+# Acta 7
+
+10 de marzo de 2026
+
+Autoría número 2.
+
+
+# Acta 8
+
+17 de marzo de 2026
+
