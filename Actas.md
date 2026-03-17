@@ -179,10 +179,10 @@ Autoría número 2.
 
 ## 🔚 Reparto de tareas
 
-- Finalizar el temporizador de juego. (Véase)[https://github.com/Arquisoft/yovi_es1b/issues/52].
-- Admitir la internacionalización. (Véase)[https://github.com/Arquisoft/yovi_es1b/issues/88].
-- Crear una versión para dispositivos móviles. (Véase)[https://github.com/Arquisoft/yovi_es1b/issues/91].
-- Agregar a otros usuarios y unirse a grupos, así como ver sus estadísticas y datos. (Véase)[https://github.com/Arquisoft/yovi_es1b/issues/92].
-- Crear un ranking de usuarios, en el cual se ordenen acorde a varios tipos de métricas. (Véase)[https://github.com/Arquisoft/yovi_es1b/issues/93].
-- Sugerir pistas o celdas de juego. (Véase)[https://github.com/Arquisoft/yovi_es1b/issues/94].
-- Deshacer movimientos. (Véase)[https://github.com/Arquisoft/yovi_es1b/issues/95].
+- Finalizar el temporizador de juego. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/52).
+- Admitir la internacionalización. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/88).
+- Crear una versión para dispositivos móviles. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/91).
+- Agregar a otros usuarios y unirse a grupos, así como ver sus estadísticas y datos. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/92).
+- Crear un ranking de usuarios, en el cual se ordenen acorde a varios tipos de métricas. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/93).
+- Sugerir pistas o celdas de juego. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/94).
+- Deshacer movimientos. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/95).
