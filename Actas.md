@@ -148,6 +148,13 @@
 
 10 de marzo de 2026
 
+## 👥 Participantes
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
 
 Autoría número 2.
 
@@ -155,4 +162,11 @@ Autoría número 2.
 # Acta 8
 
 17 de marzo de 2026
+
+## 👥 Participantes
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
 
