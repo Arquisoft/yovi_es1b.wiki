@@ -186,3 +186,25 @@ Autoría número 2.
 - Crear un ranking de usuarios, en el cual se ordenen acorde a varios tipos de métricas. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/93).
 - Sugerir pistas o celdas de juego. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/94).
 - Deshacer movimientos. [Véase](https://github.com/Arquisoft/yovi_es1b/issues/95).
+
+
+# Acta 9
+
+24 de marzo de 2026
+
+## 👥 Participantes
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
+
+## 💡 Decisiones
+
+- Rediseñar el código de la aplicación para hacerlo más mantenible.
+
+
+## 🔚 Reparto de tareas
+
+- Se debe continuar con las tareas opcionales e investigar nuevas funcionalidades.
