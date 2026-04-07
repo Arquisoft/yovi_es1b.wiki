@@ -208,3 +208,25 @@ Autoría número 2.
 ## 🔚 Reparto de tareas
 
 - Se debe continuar con las tareas opcionales e investigar nuevas funcionalidades.
+
+
+# Acta 10
+
+07 de abril de 2026
+
+## 👥 Participantes
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
+
+Sesión de entrega 3
+
+
+## 💡 Decisiones
+
+- Implementar https
+- Mejorar la aplicación general y finalizar funcionalidades comenzadas.
+
