@@ -18,5 +18,7 @@ El componente **PayPalStore.tsx** es la pieza que conecta el código de la aplic
 
 ### Tres funciones principales
 1. createOrder: Se utiliza para decirle a PayPal la compra que se quiere realizar. PayPal genera un ID de orden único en sus servidores.
-   `intent: "CAPTURE"` indica que se quiere cobrar el dinero cuando el usuario acepte, no más adelante.
-2. 
+   - `intent: "CAPTURE"` indica que se quiere cobrar el dinero cuando el usuario acepte, no más adelante.
+2. onApprove: Esta función se dispara cuando el usuario pone su contraseña de Sandbox y le da a "Aceptar".
+   - `actions.order?.capture()` es la orden final. Hasta que no se llama a esto el dinero no se mueve. Es un paso de seguridad.
+   - `details.payer?.name`: Se utiliza el Optional Chaining (?.) para leer el nombre del comprador sin que la App explote si el dato falta.
