@@ -22,3 +22,11 @@ El componente **PayPalStore.tsx** es la pieza que conecta el código de la aplic
 2. onApprove: Esta función se dispara cuando el usuario pone su contraseña de Sandbox y le da a "Aceptar".
    - `actions.order?.capture()` es la orden final. Hasta que no se llama a esto el dinero no se mueve. Es un paso de seguridad.
    - `details.payer?.name`: Se utiliza el Optional Chaining (?.) para leer el nombre del comprador sin que la App explote si el dato falta.
+3. onSuccess: Es el puente que conecta el pago con el juego. Cuando PayPal confirma el éxito, esta función:
+   - Actualiza el estado de `totalScore` en React para que el usuario vea el cambio al instante.
+   - Llama al `gameService` para que el servidor de Node guarde la compra en MongoDB.
+
+
+## Ventajas de usar PayPal Developer
+- Uso de SDKs oficiales: Se utilizan herramientas oficiales que usan las grandes empresas.
+- Seguridad delegada: La aplicación no guarda tarjetas de crédito. Se delega la seguridad en PayPal.
