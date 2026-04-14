@@ -230,3 +230,21 @@ Sesión de entrega 3
 - Implementar https
 - Mejorar la aplicación general y finalizar funcionalidades comenzadas.
 
+
+# Acta 11
+
+14 de abril de 2026
+
+## 👥 Participantes
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
+
+## 💡 Decisiones
+
+- No implementar demasiada funcionalidad nueva, centrarse en pruebas y preparar la presentación.
+
+
