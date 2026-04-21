@@ -248,3 +248,23 @@ Sesión de entrega 3
 - No implementar demasiada funcionalidad nueva, centrarse en pruebas y preparar la presentación.
 
 
+
+# Acta 12
+
+21 de abril de 2026
+
+## 👥 Participantes
+- Nahiara Sánchez García
+- Hugo Tejedor Arcoitza
+- Diego Abeijón Rodriguez
+- Eva Menéndez Hernández
+- Moisés Montes Iglesias
+
+
+## 💡 Decisiones
+
+- Decidir los últimos detalles que implementar en la aplicación.
+- Ultimar los test
+- Realizar las pruebas de carga.
+
+
