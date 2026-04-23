@@ -8,7 +8,7 @@ Para ello, una vez se accede al portal de PayPal Developer se puede ver:
 Además, para que el código de React sepa a qué cuenta mandar el dinero, PayPal proporciona un Client ID, que es una cadena de texto que se escribe en el código. Así PayPal sabe que no debe tocar una cuenta real, sino que es una cuenta de pruebas.
 
 ## Flujo de puntos
-Anteriormente solo se podían conseguir puntos ganando partidas. De esta manera, se pueden comprar 1000 puntos con 1000€.
+Anteriormente solo se podían conseguir puntos ganando partidas. De esta manera, se pueden comprar 1000 puntos con 1€.
 
 ## Explicación de implementación
 El componente **PayPalStore.tsx** es la pieza que conecta el código de la aplicación con los servidores financieros de PayPal.
