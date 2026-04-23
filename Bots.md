@@ -28,7 +28,7 @@ Se podría describir como "Defensa preventiva prioritariamente", pues su objetiv
 ## Edge_Bot
 
 ### Descripción
-Este bot esta diseñado para una dificultad "facil". Nace de dudas sobre la implementacion del tamaño de tablero variable y la necesidad de implementacion de varios bot por dificultad
+Este bot esta diseñado para una dificultad "facil". Nace de dudas sobre la implementacion del tamaño de tablero variable y la necesidad de implementacion de varios bot por dificultad.
 Este bot tiene una restricción de comportamiento absoluta, se niega a jugar en el interior del tablero. Utiliza el cálculo de coordenadas matemáticas baricéntricas (detectando si la fila o la columna tocan el límite geométrico de la matriz) para confinar todos sus movimientos exclusivamente al anillo perimetral del triángulo
 
 ### Estrategia:
