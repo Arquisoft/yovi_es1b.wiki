@@ -16,7 +16,7 @@ B: Ficha del jugador azul.
 
 R: Ficha del jugador rojo.
 
-Ejemplo de Petición:
+## Ejemplo de Petición:
 {
   "bot_id": "easy",
   "position": {
