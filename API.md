@@ -40,8 +40,8 @@ Nota: El tamaño del tablero es dinámico; el motor de Rust infiere las dimensio
 
 ### Petición del cliente:
 `{
-  "bot_id": "pro_bot",
-  "position": "./../.../..../...../......"
+  "position": "B/BR/.R.",
+  "bot_id": "pro_bot"
 }`
 
 ### Respuesta del Motor:
