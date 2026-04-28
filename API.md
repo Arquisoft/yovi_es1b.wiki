@@ -49,6 +49,6 @@ Nota: El tamaño del tablero es dinámico; el motor de Rust infiere las dimensio
 Incluye la acción realizada y el nuevo estado resultante para evitar peticiones extra.
 
 `{
-  "action": "move(0,0,5)",
-  "position": "./../.../..../...../B....."
+  "action": "move(1,2,0)",
+  "position": "B/BR/RR."
 }`
